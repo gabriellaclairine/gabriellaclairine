@@ -1,4 +1,5 @@
 # Hi there 👋 I'm Gaby  
+🎓 Data Science Undergraduate at BINUS University | 💻 Associate System Analyst at Bina Nusantara IT Division | 🌟 Scholarship Mentor of SASC BINUS University
 
 🎓 Fifth-semester **Data Science student** at Binus University  
 📊 Passionate about **data analysis, visualization, preprocessing, and modeling**  
