@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there 👋 I'm Gaby  
 
-<!--
-**gabriellaclairine/gabriellaclairine** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Fifth-semester **Data Science student** at Binus University  
+📊 Passionate about **data analysis, visualization, preprocessing, and modeling**  
+💼 Currently looking to work in **data-related roles** (Data Analyst, Business Intelligence, Data Science Intern)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech & Tools
+- **Programming & Data**: Python, R, SQL, Data Preprocessing & Cleaning, Modeling, Data Visualization,  Statistical Analysis  
+- **Web Development**: HTML, CSS, JavaScript, Front-End Development  
+- **Design**: Figma  
+- **Productivity**: Microsoft Office (Word, Excel, PowerPoint)  
+
+---
+
+✨ Always eager to learn new things and apply my skills to solve real-world problems!
