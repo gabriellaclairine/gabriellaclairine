@@ -10,7 +10,16 @@
 - **Programming & Data**: Python, R, SQL, Data Preprocessing & Cleaning, Modeling, Data Visualization,  Statistical Analysis  
 - **Web Development**: HTML, CSS, JavaScript, Front-End Development  
 - **Design**: Figma  
-- **Productivity**: Microsoft Office (Word, Excel, PowerPoint)  
+- **Productivity**: Microsoft Office (Word, Excel, PowerPoint)
+
+---
+
+## 📫 Let’s Connect
+I’m happy to collaborate or chat about data, analytics, and portfolios.  
+
+- 📧 **Email:** gabriellaaclairine@gmail.com
+- 💼 **LinkedIn:** www.linkedin.com/in/gabriellaclairine
+- 📸 **Instagram:** [gabriella.clairine](https://www.instagram.com/gabriella.clairine/)
 
 ---
 
