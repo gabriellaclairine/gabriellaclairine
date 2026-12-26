@@ -11,7 +11,7 @@ Looking for a full-time data science, machine learning or analytics role, availa
 | Project | What it is |
 |---|---|
 | [Sign language recognition](https://github.com/gabriellaclairine/sign-language-recognition-app) | Webcam to Indonesian word in the browser. MediaPipe hand geometry and a Transformer (83.9% mean F1, 5-fold CV), served with Streamlit. |
-| [Indonesian news summarization dataset](https://github.com/gabriellaclairine/indonesian-news-summarization-dataset) | 1,000 Detik.com articles with hand-written summaries, entity groups and aspect labels. Behind my first-author IEEE IES 2026 paper. |
+| [Indonesian news summarization dataset](https://github.com/gabriellaclairine/indonesian-news-summarization-dataset) | 1,000 Detik.com articles with hand-written summaries, entity groups and aspect labels. Behind my IEEE IES 2026 conference paper. |
 | [Loan approval prediction](https://github.com/gabriellaclairine/loan-approval-prediction) | XGBoost with preprocessing pipelines, deployed as a Streamlit app. |
 | [Obesity level prediction](https://github.com/gabriellaclairine/obesity-level-prediction) | A 7-class model behind a FastAPI backend with a Streamlit form. |
 | [Customer segmentation](https://github.com/gabriellaclairine/customer-segmentation-modeling) | K-Means found 3 customer segments in 2,200+ records (silhouette 0.38). |
@@ -27,7 +27,7 @@ My internship work at BCA (an IndoBERT ensemble classifying customer feedback, a
 
 ## Recognition
 
-- First-author paper, IEEE IES 2026
+- IEEE IES 2026 conference paper
 - Grant awardee, PKM-KC 2025 (built the goat-sound classification model for Mbelys)
 - Runner-up, National Datathon 2025 (UI RISTEK)
 - Dean's List, BINUS University
