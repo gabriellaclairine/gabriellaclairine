@@ -1,33 +1,33 @@
 # Hi, I'm Gabriella Clairine
 
-Data science undergraduate at BINUS University (GPA 3.96) and data scientist intern at BCA, Jakarta. I turn messy data into decisions people act on, across analysis and dashboards, machine learning, and Indonesian NLP.
+Data science undergraduate at BINUS University (GPA 3.96, graduating August 2027) and data scientist intern at BCA, Jakarta. I build machine learning and Indonesian NLP systems and turn the results into dashboards and reports people can act on.
 
 [Portfolio](https://gabriella-clairine.vercel.app) | [LinkedIn](https://www.linkedin.com/in/gabriellaclairine) | [Tableau Public](https://public.tableau.com/app/profile/gabriella.clairine/vizzes)
 
-Open to internships and graduate roles in data, on site in Jakarta or remote.
+Looking for a full-time data science, machine learning or analytics role, available from 2 February 2027. On site in Jakarta or remote.
 
 ## Featured work
 
 | Project | What it is |
 |---|---|
-| [Sign language recognition](https://github.com/gabriellaclairine/sign-language-recognition-app) | Webcam to Indonesian word in the browser. MediaPipe hand geometry and a Transformer, served with Streamlit. |
+| [Sign language recognition](https://github.com/gabriellaclairine/sign-language-recognition-app) | Webcam to Indonesian word in the browser. MediaPipe hand geometry and a Transformer (83.9% mean F1, 5-fold CV), served with Streamlit. |
 | [Indonesian news summarization dataset](https://github.com/gabriellaclairine/indonesian-news-summarization-dataset) | 1,000 Detik.com articles with hand-written summaries, entity groups and aspect labels. Behind my first-author IEEE IES 2026 paper. |
 | [Loan approval prediction](https://github.com/gabriellaclairine/loan-approval-prediction) | XGBoost with preprocessing pipelines, deployed as a Streamlit app. |
 | [Obesity level prediction](https://github.com/gabriellaclairine/obesity-level-prediction) | A 7-class model behind a FastAPI backend with a Streamlit form. |
-| [Customer segmentation](https://github.com/gabriellaclairine/customer-segmentation-modeling) | K-Means clustering of customers by demographics and purchasing behavior. |
-| [Netflix Prize recommender](https://github.com/gabriellaclairine/netflix-prize-recommendation-system) | Collaborative filtering and matrix factorization. |
+| [Customer segmentation](https://github.com/gabriellaclairine/customer-segmentation-modeling) | K-Means found 3 customer segments in 2,200+ records (silhouette 0.38). |
+| [Video game recommender](https://github.com/gabriellaclairine/video-game-recommendation-system) | Content-based recommendations with cosine similarity on sales and genre data. |
 
-My internship work at BCA (NLP classification of daily customer feedback, automated reporting, an executive dashboard) is internal, so there is no public code. I describe it on my [portfolio](https://gabriella-clairine.vercel.app/bca-feedback-nlp.html).
+My internship work at BCA (an IndoBERT ensemble classifying customer feedback, an automated reporting pipeline that processes 300x more data, and a dashboard mockup) is internal, so there is no public code. I describe it on my [portfolio](https://gabriella-clairine.vercel.app/projects/bca-feedback-nlp).
 
 ## Skills
 
-- **Data and ML:** Python, R, SQL, machine learning, deep learning (TensorFlow), NLP
-- **Delivery:** FastAPI, Streamlit, HTML dashboards
-- **Reporting:** Tableau, Excel, Google Sheets
+- **Data and ML:** Python, R, SQL, machine learning, deep learning, NLP (IndoBERT), statistical analysis
+- **Delivery:** FastAPI, Streamlit
+- **BI and tools:** Tableau, Figma, Microsoft Office, Google Workspace
 
 ## Recognition
 
 - First-author paper, IEEE IES 2026
-- Grant awardee, PKM-KC 2025
+- Grant awardee, PKM-KC 2025 (built the goat-sound classification model for Mbelys)
 - Runner-up, National Datathon 2025 (UI RISTEK)
 - Dean's List, BINUS University
