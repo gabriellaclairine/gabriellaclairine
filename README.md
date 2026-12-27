@@ -10,12 +10,12 @@ Looking for a full-time data science, machine learning or analytics role, availa
 
 | Project | What it is |
 |---|---|
+| [Indonesian news assistant (RAG)](https://github.com/gabriellaclairine/indonesian-news-rag-assistant) | Ask 1,000 news articles a question and get an answer with sources, or a refusal when the articles do not cover it. Hybrid search, reranking, LangGraph and FastAPI. [Live demo](https://gabriella-news-rag.streamlit.app). |
 | [Sign language recognition](https://github.com/gabriellaclairine/sign-language-recognition-app) | Webcam to Indonesian word in the browser. MediaPipe hand geometry and a Transformer (83.9% mean F1, 5-fold CV), served with Streamlit. |
 | [Indonesian news summarization dataset](https://github.com/gabriellaclairine/indonesian-news-summarization-dataset) | 1,000 Detik.com articles with hand-written summaries, entity groups and aspect labels. Behind my IEEE IES 2026 conference paper. |
 | [Loan approval prediction](https://github.com/gabriellaclairine/loan-approval-prediction) | XGBoost with preprocessing pipelines, deployed as a Streamlit app. |
 | [Obesity level prediction](https://github.com/gabriellaclairine/obesity-level-prediction) | A 7-class model behind a FastAPI backend with a Streamlit form. |
 | [Customer segmentation](https://github.com/gabriellaclairine/customer-segmentation-modeling) | K-Means found 3 customer segments in 2,200+ records (silhouette 0.38). |
-| [Video game recommender](https://github.com/gabriellaclairine/video-game-recommendation-system) | Content-based recommendations with cosine similarity on sales and genre data. |
 
 My internship work at BCA (an IndoBERT ensemble classifying customer feedback, an automated reporting pipeline that processes 300x more data, and a dashboard mockup) is internal, so there is no public code. I describe it on my [portfolio](https://gabriella-clairine.vercel.app/projects/bca-feedback-nlp).
 
