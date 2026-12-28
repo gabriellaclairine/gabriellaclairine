@@ -11,7 +11,7 @@ Looking for a full-time data science, machine learning or analytics role, availa
 | Project | What it is |
 |---|---|
 | [Indonesian news assistant (RAG)](https://github.com/gabriellaclairine/indonesian-news-rag-assistant) | Ask 1,000 news articles a question and get an answer with sources, or a refusal when the articles do not cover it. Hybrid search, reranking, LangGraph and FastAPI. [Live demo](https://gabriella-news-rag.streamlit.app). |
-| [Sign language recognition](https://github.com/gabriellaclairine/sign-language-recognition-app) | Webcam to Indonesian word in the browser. MediaPipe hand geometry and a Transformer (83.9% mean F1, 5-fold CV), served with Streamlit. |
+| [Sign language recognition (SIBI)](https://github.com/lilianadj05/new-kamus-sibi-app) | Thesis project in a team of three, in progress. Recognizes 17 Indonesian sign words from a webcam using MediaPipe Hands and a Transformer (81.8% F1, 5-fold CV x 3 seeds). My experiments: Holistic vs Hands, 2D vs 3D coordinates, and frame count. |
 | [Indonesian news summarization dataset](https://github.com/gabriellaclairine/indonesian-news-summarization-dataset) | 1,000 Detik.com articles with hand-written summaries, entity groups and aspect labels. Behind my IEEE IES 2026 conference paper. |
 | [Loan approval prediction](https://github.com/gabriellaclairine/loan-approval-prediction) | XGBoost with preprocessing pipelines, deployed as a Streamlit app. |
 | [Obesity level prediction](https://github.com/gabriellaclairine/obesity-level-prediction) | A 7-class model behind a FastAPI backend with a Streamlit form. |
